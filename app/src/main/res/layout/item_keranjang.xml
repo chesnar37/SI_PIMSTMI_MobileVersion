@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="0dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="1dp"
+    app:strokeWidth="0dp"
+    app:cardBackgroundColor="@color/surface_white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imgAlatKeranjang"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="centerCrop"
+            android:background="#E0E0E0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvNamaAlatKeranjang"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Nama Alat"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="8dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            app:layout_constraintEnd_toStartOf="@+id/btnHapusKeranjang"
+            app:layout_constraintStart_toEndOf="@+id/imgAlatKeranjang"
+            app:layout_constraintTop_toTopOf="@+id/imgAlatKeranjang" />
+
+        <!-- Container untuk Qty dan tombol increment/decrement -->
+        <LinearLayout
+            android:id="@+id/llQtyContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="8dp"
+            app:layout_constraintStart_toStartOf="@+id/tvNamaAlatKeranjang"
+            app:layout_constraintTop_toBottomOf="@+id/tvNamaAlatKeranjang">
+
+            <!-- Tombol Minus -->
+            <ImageButton
+                android:id="@+id/btnMinusKeranjang"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_revert"
+                android:tint="@color/primary_navy"
+                android:padding="6dp"
+                android:contentDescription="Kurangi" />
+
+            <!-- TextView Qty -->
+            <TextView
+                android:id="@+id/tvQtyKeranjang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Qty: 1"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                android:minWidth="60dp"
+                android:gravity="center"
+                android:layout_marginHorizontal="8dp" />
+
+            <!-- Tombol Plus -->
+            <ImageButton
+                android:id="@+id/btnPlusKeranjang"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_input_add"
+                android:tint="@color/primary_navy"
+                android:padding="6dp"
+                android:contentDescription="Tambah" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnHapusKeranjang"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_delete"
+            android:tint="@color/error_red"
+            android:padding="12dp"
+            android:contentDescription="Hapus"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
+
+
+
+
+
+
+
+
+
+

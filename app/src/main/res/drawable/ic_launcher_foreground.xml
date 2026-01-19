@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Toolbox Main Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,28 L18,28 A7,7 0 0,1 25,21 L63,21 A7,7 0 0,1 70,28 L86,28 A7,7 0 0,1 93,35 L93,81 A7,7 0 0,1 86,88 L18,88 A7,7 0 0,1 11,81 L11,35 A7,7 0 0,1 18,28 Z" />
+    
+    <!-- Toolbox Handle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,21 L36,11 A5,5 0 0,1 41,6 L67,6 A5,5 0 0,1 72,11 L72,21" />
+    
+    <!-- Handle Inner Arc -->
+    <path
+        android:fillColor="#1B263B"
+        android:pathData="M36,21 L36,15 A6,6 0 0,1 42,9 L66,9 A6,6 0 0,1 72,15 L72,21" />
+    
+    <!-- Divider Line -->
+    <path
+        android:strokeColor="#E0E1DD"
+        android:strokeWidth="1.5"
+        android:pathData="M26,48 L82,48" />
+    
+    <!-- Wrench Icon (Top Left) -->
+    <group
+        android:translateX="32"
+        android:translateY="32">
+        <!-- Wrench Head -->
+        <path
+            android:fillColor="#1B263B"
+            android:pathData="M4,8 A3,3 0 0,1 10,8 A2,2 0 0,1 8,10 A3,3 0 0,1 4,8 Z" />
+        <!-- Wrench Handle -->
+        <path
+            android:fillColor="#1B263B"
+            android:strokeColor="#1B263B"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:pathData="M7,10 L7,20" />
+    </group>
+    
+    <!-- Screwdriver Icon (Top Right) -->
+    <group
+        android:translateX="68"
+        android:translateY="32">
+        <!-- Screwdriver Handle -->
+        <path
+            android:fillColor="#1B263B"
+            android:pathData="M6,6 L10,6 A1.5,1.5 0 0,1 11.5,7.5 L11.5,16 A1.5,1.5 0 0,1 10,17.5 L6,17.5 A1.5,1.5 0 0,1 4.5,16 L4.5,7.5 A1.5,1.5 0 0,1 6,6 Z" />
+        <!-- Screwdriver Shaft -->
+        <path
+            android:fillColor="#1B263B"
+            android:pathData="M7.5,17.5 L7.5,23 L9.5,23 L9.5,17.5 Z" />
+        <!-- Screwdriver Tip -->
+        <path
+            android:fillColor="#1B263B"
+            android:pathData="M8.5,23 L6.5,26 L10.5,26 Z" />
+    </group>
+    
+    <!-- Hammer Icon (Bottom Left) -->
+    <group
+        android:translateX="32"
+        android:translateY="64">
+        <!-- Hammer Head -->
+        <path
+            android:fillColor="#1B263B"
+            android:pathData="M4,8 L12,8 L12,14 L4,14 Z" />
+        <!-- Hammer Handle -->
+        <path
+            android:fillColor="#1B263B"
+            android:strokeColor="#1B263B"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:pathData="M8,14 L8,20" />
+    </group>
+    
+    <!-- Pliers Icon (Bottom Right) -->
+    <group
+        android:translateX="68"
+        android:translateY="64">
+        <!-- Pliers Left Handle -->
+        <path
+            android:fillColor="#1B263B"
+            android:pathData="M5,8 Q3.5,11.5 3.5,15 Q3.5,18.5 5,20.5 L6.5,18.5 Q6,17 6,15 Q6,13 6.5,11.5 Z" />
+        <!-- Pliers Right Handle -->
+        <path
+            android:fillColor="#1B263B"
+            android:pathData="M11,8 Q12.5,11.5 12.5,15 Q12.5,18.5 11,20.5 L9.5,18.5 Q10,17 10,15 Q10,13 9.5,11.5 Z" />
+        <!-- Pliers Joint -->
+        <path
+            android:fillColor="#1B263B"
+            android:pathData="M8,15 A1.2,1.2 0 1,1 8,16.2 A1.2,1.2 0 1,1 8,15 Z" />
+    </group>
+    
+</vector>

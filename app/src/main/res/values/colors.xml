@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Purple colors - kept for backward compatibility -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    
+    <!-- Biru Dongker Theme Colors -->
+    <color name="primary_dark_navy">#0D1B2A</color>
+    <color name="primary_navy">#1B263B</color>
+    <color name="primary_darker">#0A1628</color>
+    <color name="primary_light">#415A77</color>
+    <color name="accent_blue_gray">#778DA9</color>
+    <color name="secondary_accent">#E0E1DD</color>
+    
+    <!-- Background & Surface Colors -->
+    <color name="background_light">#F8F9FA</color>
+    <color name="surface_white">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#F44336</color>
+    <color name="warning_orange">#FF9800</color>
+    
+    <!-- Legacy Blue colors - updated to biru dongker for compatibility -->
+    <color name="blue_500">#1B263B</color>
+    <color name="blue_600">#0D1B2A</color>
+    <color name="blue_700">#0A1628</color>
+    <color name="blue_800">#0A1628</color>
+    
+    <!-- Category badge colors -->
+    <color name="category_cutting_tools">#1B263B</color>
+    <color name="category_mesin">#FF9800</color>
+    <color name="category_measure">#1B263B</color>
+    
+    <!-- Stock badge color -->
+    <color name="stock_green">#4CAF50</color>
+    
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="orange">#FF9800</color>
+    
+    <!-- Login button colors - updated to biru dongker -->
+    <color name="login_blue">#1B263B</color>
+    <color name="login_blue_dark">#0D1B2A</color>
+    
+    <!-- Alert success green -->
+    <color name="alert_success_green">#4CAF50</color>
+    
+    <!-- Additional colors for gradients and effects -->
+    <color name="divider_gray">#E0E0E0</color>
+    <color name="shadow_dark">#40000000</color>
+    <color name="ripple_overlay">#331B263B</color>
+</resources>
